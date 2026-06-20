@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+
+# Local private exports and generated analysis outputs
+Chatgpt_Export/
+Notion_Export/
+data/raw/
+outputs/

@@ -1,0 +1,2 @@
+# No required third-party packages.
+# Optional OpenAI API calls are implemented with Python's standard library.
