@@ -1,0 +1,48 @@
+[
+  {
+    "conversation_id": "fixture-conversation-1",
+    "id": "fixture-conversation-1",
+    "title": "AISNS TL design",
+    "create_time": 1719504923.0,
+    "update_time": 1719505923.0,
+    "default_model_slug": "gpt-4o",
+    "mapping": {
+      "m1": {
+        "id": "m1",
+        "parent": null,
+        "message": {
+          "id": "m1",
+          "author": {"role": "user"},
+          "content": {
+            "content_type": "text",
+            "parts": ["AISNSでTL最適化を作りたい。クリックや興味一致ではなく、人間の自由・価値・自己形成を根拠にしたい。既存SNSは怒りと依存を増幅しやすいのが問題だと思う。"]
+          },
+          "create_time": 1719504923.0
+        }
+      },
+      "m2": {
+        "id": "m2",
+        "parent": "m1",
+        "message": {
+          "id": "m2",
+          "author": {"role": "assistant"},
+          "content": {"content_type": "text", "parts": ["設計できます。"]},
+          "create_time": 1719505000.0
+        }
+      },
+      "m3": {
+        "id": "m3",
+        "parent": "m2",
+        "message": {
+          "id": "m3",
+          "author": {"role": "user"},
+          "content": {
+            "content_type": "text",
+            "parts": ["ChatGPTとNotion履歴からPersonal Knowledge Graphを作り、DAGとしてRootPrinciple、CoreValue、Project、Evidenceを根拠付きで接続したい。反証条件も必要。"]
+          },
+          "create_time": 1719505923.0
+        }
+      }
+    }
+  }
+]
