@@ -26,15 +26,16 @@ Work completed:
 - Verified staged publish scope excluded root `Chatgpt_Export/`, `Discord_Export/`, `Notion_Export/`, `.venv/`, `out/`, `.DS_Store`, `__pycache__`, and `*.pyc`.
 - Included only small synthetic test fixtures under `tests/fixtures/`.
 - Pushed `codex/upload-local-mvp` and opened draft PR `https://github.com/NaaaaGata/AI_Native_SNS/pull/1`.
+- After user approval to overwrite, fast-forwarded GitHub `main` to the uploaded MVP commit without force-pushing.
+- Confirmed PR #1 is merged and remote `main` points at the uploaded MVP.
 
 Tests:
 
 - `.venv/bin/python -m unittest discover -s tests`
-- Result: passed, 46 tests in 0.749s locally and 46 tests in 0.382s from the temporary publish checkout.
+- Result: passed, 46 tests in 0.749s locally, 46 tests in 0.382s from the temporary publish checkout, and 46 tests in 0.268s immediately before updating `main`.
 
 Remaining tasks:
 
-- Review and merge PR #1 when ready.
 - Continue with `NEXT_ACTIONS.md` Task 4 after merge.
 
 Next resume point:
